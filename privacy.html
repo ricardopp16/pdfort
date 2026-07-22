@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PDFort</title>
+  <style>
+    :root { --bg:#f8fafc; --text:#0f172a; --muted:#64748b; --accent:#dc2626; --border:#e2e8f0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+    h1 { font-size: 30px; margin-bottom: 6px; }
+    .date { color: var(--muted); font-size: 14px; margin-bottom: 28px; }
+    h2 { font-size: 19px; margin: 28px 0 8px; }
+    p, li { font-size: 15px; color: #334155; }
+    ul { padding-left: 22px; }
+    a { color: var(--accent); }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#0b1120; --text:#e2e8f0; --muted:#94a3b8; --border:#1e2a44; }
+      p, li { color: #cbd5e1; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Privacy Policy</h1>
+    <p class="date">PDFort browser extension · Effective date: July 22, 2026</p>
+
+    <h2>The short version</h2>
+    <p>
+      PDFort collects <strong>no data whatsoever</strong>, and — the whole point of the
+      product — <strong>your PDF files are never uploaded anywhere</strong>. All processing
+      (merging, splitting, rotating, building) happens locally in your browser, on your
+      device. There are no servers, no analytics, no accounts.
+    </p>
+
+    <h2>Your files</h2>
+    <p>
+      When you open files in PDFort they are read into your browser's memory, processed
+      there, and saved back to your device through the normal download flow. They are not
+      transmitted over the network, cached by us, or shared with anyone. Close the tab and
+      they're gone from memory.
+    </p>
+
+    <h2>What the extension stores, and where</h2>
+    <ul>
+      <li><strong>Your Pro license key</strong> (if you buy Pro) is stored locally on your device. That is the only thing PDFort persists.</li>
+    </ul>
+
+    <h2>Permissions explained</h2>
+    <ul>
+      <li><strong>Storage</strong>: saves the license state described above.</li>
+      <li><strong>Alarms</strong>: periodically revalidates the Pro license.</li>
+      <li><strong>gumroad.com access</strong>: used exclusively to validate Pro license keys against Gumroad's public licensing API.</li>
+    </ul>
+    <p>
+      PDFort does not read, access or modify the pages you visit. It has no content scripts
+      and no host permissions beyond the Gumroad licensing endpoint.
+    </p>
+
+    <h2>Payments (PDFort Pro)</h2>
+    <p>
+      Pro purchases are processed by
+      <a href="https://gumroad.com" rel="noopener">Gumroad</a>, which handles your email
+      address and payment details under its own privacy policy. PDFort itself never sees or
+      stores your payment information. If you activate a Pro license, the extension sends
+      only the license key you typed to Gumroad's API to confirm it is valid — nothing else.
+    </p>
+
+    <h2>Changes</h2>
+    <p>
+      If this policy ever changes, the new version will be published at this address with an
+      updated effective date.
+    </p>
+
+    <h2>Contact</h2>
+    <p>Questions? Email <a href="mailto:ricardo.pp.16@gmail.com">ricardo.pp.16@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
